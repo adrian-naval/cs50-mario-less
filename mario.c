@@ -7,7 +7,7 @@ int main(void)
 
     scanf("%d", &number);
     
-    if (number >= 0) {
+    if (number > 0) {
         // Print hashes for positive numbers
         for (int i = 0; i < number; i++) {
             // Print spaces
