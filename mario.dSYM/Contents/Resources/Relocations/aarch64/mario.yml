@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/adrian/Documents/Code/Uni/CS50/2/mario-less-adrian-naval/mario'
+relocations:     []
+...
